@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paripoorana G</title>
+    <meta name="description" content="Portfolio of Paripoorana G — Frontend Developer, ML Enthusiast.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-inner">
+            <span class="loader-name">P<span>.</span>G</span>
+            <div class="loader-bar"><div class="loader-fill"></div></div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">PG<span class="logo-dot">.</span></a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <a href="#contact" class="nav-cta">Hire Me</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="grid-overlay"></div>
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+            <div class="orb orb-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge reveal-up">
+                <span class="badge-dot"></span>
+                Seeking opportunities &middot; open for relocation &middot; available from June 2026
+            </div>
+            <h1 class="hero-name reveal-up">
+                <span class="name-line">Paripoorana</span>
+                <span class="name-line italic">G.</span>
+            </h1>
+            <p class="hero-tagline reveal-up">
+                Frontend Developer &amp; ML Enthusiast
+                <span class="tagline-sub">crafting intelligent, elegant digital experiences</span>
+            </p>
+            <div class="hero-actions reveal-up">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+                <a href="PARIPOORANA_G.pdf" download class="btn btn-outline">
+                    <i class="fas fa-download"></i> Download CV
+                </a>
+            </div>
+            <div class="hero-stats reveal-up">
+                <div class="stat">
+                    <span class="stat-num">3</span>
+                    <span class="stat-label">Internships</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-num">9.01</span>
+                    <span class="stat-label">UG CGPA</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-num">7.04</span>
+                    <span class="stat-label">PG CGPA</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-num">&#127942;</span>
+                    <span class="stat-label">Best Paper Award</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-floating-tags">
+            <span class="tag-float t1">Analytical</span>
+            <span class="tag-float t2">Innovative</span>
+            <span class="tag-float t3">Adaptive</span>
+            <span class="tag-float t4">Meticulous</span>
+            <span class="tag-float t5">Creative</span>
+            <span class="tag-float t6">Driven</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-num">01</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text reveal-left">
+                    <p class="about-lead">
+                        I am a Master of Computer Applications candidate at <strong>SASTRA Deemed University</strong>, driven by a passion for building technology that solves real-world problems.
+                    </p>
+                    <p class="about-body">
+                        With a strong foundation in frontend development, machine learning, and IoT systems, I bring both creative and analytical thinking to every project. My work spans from intelligent disease prediction systems to award-winning smart agriculture research presented at international conferences.
+                    </p>
+                    <p class="about-body">
+                        I thrive in collaborative, global environments and am actively seeking an opportunity where I can contribute meaningfully while growing as a technologist.
+                    </p>
+                    <div class="about-languages">
+                        <span class="lang-label">Languages:</span>
+                        <div class="lang-tag-wrap">
+                            <span class="lang-tag">English</span>
+                            <div class="lang-popup">
+                                <span class="lang-popup-name">English</span>
+                                <div class="lang-skills">
+                                    <span><i class="fas fa-comments"></i> Speak</span>
+                                    <span><i class="fas fa-headphones"></i> Listen</span>
+                                    <span><i class="fas fa-book-open"></i> Read</span>
+                                    <span><i class="fas fa-pen"></i> Write</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="lang-tag-wrap">
+                            <span class="lang-tag">Tamil</span>
+                            <div class="lang-popup">
+                                <span class="lang-popup-name">Tamil</span>
+                                <div class="lang-skills">
+                                    <span><i class="fas fa-star"></i> Mother Tongue</span>
+                                    <span><i class="fas fa-comments"></i> Speak</span>
+                                    <span><i class="fas fa-headphones"></i> Listen</span>
+                                    <span><i class="fas fa-book-open"></i> Read</span>
+                                    <span><i class="fas fa-pen"></i> Write</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="lang-tag-wrap">
+                            <span class="lang-tag">Hindi</span>
+                            <div class="lang-popup">
+                                <span class="lang-popup-name">Hindi</span>
+                                <div class="lang-skills">
+                                    <span><i class="fas fa-book-open"></i> Read</span>
+                                    <span><i class="fas fa-pen"></i> Write</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-links">
+                        <a href="https://github.com/paripoorana" target="_blank" class="about-link">
+                            <i class="fab fa-github"></i> GitHub
+                        </a>
+                        <a href="https://www.linkedin.com/in/paripoorana-g-572932249" target="_blank" class="about-link">
+                            <i class="fab fa-linkedin"></i> LinkedIn
+                        </a>
+                    </div>
+                </div>
+                <div class="about-card-wrap reveal-right">
+                    <div class="about-card">
+                        <div class="card-header">
+                            <div class="card-dots"><span></span><span></span><span></span></div>
+                            <span class="card-title">profile.json</span>
+                        </div>
+                        <div class="card-body">
+                            <pre class="code-block"><span class="c-key">"name"</span>: <span class="c-str">"Paripoorana G"</span>,
+<span class="c-key">"role"</span>: <span class="c-str">"Frontend Developer"</span>,
+<span class="c-key">"location"</span>: <span class="c-str">"India"</span>,
+<span class="c-key">"education"</span>: <span class="c-str">"MCA @ SASTRA"</span>,
+<span class="c-key">"cgpa_ug"</span>: <span class="c-num">9.01</span>,
+<span class="c-key">"cgpa_pg"</span>: <span class="c-num">7.04</span>,
+<span class="c-key">"interests"</span>: [
+  <span class="c-str">"Frontend Dev"</span>,
+  <span class="c-str">"Machine Learning"</span>,
+  <span class="c-str">"IoT Systems"</span>
+],
+<span class="c-key">"open_to"</span>: <span class="c-str">"opportunities"</span>,
+<span class="c-key">"status"</span>: <span class="c-bool">available</span></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-num">02</span>
+                <h2 class="section-title">Skills &amp; Expertise</h2>
+            </div>
+            <div class="skills-layout">
+                <div class="skills-bars reveal-left">
+                    <h3 class="skills-subtitle">Technical Proficiency</h3>
+                    <div class="skill-item">
+                        <div class="skill-meta"><span>HTML &amp; CSS</span><span>90%</span></div>
+                        <div class="skill-track"><div class="skill-level" data-level="90"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-meta"><span>JavaScript</span><span>78%</span></div>
+                        <div class="skill-track"><div class="skill-level" data-level="78"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-meta"><span>Python</span><span>85%</span></div>
+                        <div class="skill-track"><div class="skill-level" data-level="85"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-meta"><span>Machine Learning</span><span>75%</span></div>
+                        <div class="skill-track"><div class="skill-level" data-level="75"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-meta"><span>MySQL</span><span>72%</span></div>
+                        <div class="skill-track"><div class="skill-level" data-level="72"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-meta"><span>IoT / Embedded Systems</span><span>70%</span></div>
+                        <div class="skill-track"><div class="skill-level" data-level="70"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-meta"><span>Flask</span><span>68%</span></div>
+                        <div class="skill-track"><div class="skill-level" data-level="68"></div></div>
+                    </div>
+                </div>
+                <div class="skills-tags-wrap reveal-right">
+                    <h3 class="skills-subtitle">Tools &amp; Technologies</h3>
+                    <div class="skills-tags">
+                        <div class="skill-tag-item"><i class="fab fa-html5"></i><span>HTML5</span></div>
+                        <div class="skill-tag-item"><i class="fab fa-css3-alt"></i><span>CSS3</span></div>
+                        <div class="skill-tag-item"><i class="fab fa-js"></i><span>JavaScript</span></div>
+                        <div class="skill-tag-item"><i class="fab fa-python"></i><span>Python</span></div>
+                        <div class="skill-tag-item"><i class="fas fa-database"></i><span>MySQL</span></div>
+                        <div class="skill-tag-item"><i class="fas fa-brain"></i><span>Scikit-learn</span></div>
+                        <div class="skill-tag-item"><i class="fas fa-microchip"></i><span>IoT</span></div>
+                        <div class="skill-tag-item"><i class="fab fa-git-alt"></i><span>Git</span></div>
+                        <div class="skill-tag-item"><i class="fas fa-flask"></i><span>Flask</span></div>
+                        <div class="skill-tag-item"><i class="fas fa-book"></i><span>Jupyter</span></div>
+                        <div class="skill-tag-item"><i class="fas fa-table"></i><span>Pandas</span></div>
+                        <div class="skill-tag-item"><i class="fab fa-aws"></i><span>AWS Cloud</span></div>
+                    </div>
+                    <h3 class="skills-subtitle" style="margin-top:2rem;">Soft Skills</h3>
+                    <div class="soft-skills">
+                        <span class="soft-tag">Problem-Solving</span>
+                        <span class="soft-tag">Critical Thinking</span>
+                        <span class="soft-tag">Teamwork</span>
+                        <span class="soft-tag">Adaptability</span>
+                        <span class="soft-tag">Time Management</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-num">03</span>
+                <h2 class="section-title">Experience &amp; Education</h2>
+            </div>
+            <div class="timeline">
+
+                <div class="timeline-item reveal-up">
+                    <div class="timeline-marker">
+                        <div class="marker-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="marker-line"></div>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-type edu">Education</div>
+                        <h3 class="timeline-title">Master of Computer Applications</h3>
+                        <span class="timeline-org">SASTRA Deemed University</span>
+                        <span class="timeline-date">2024 – 2026</span>
+                        <p class="timeline-desc">Currently pursuing MCA with focus on software engineering, machine learning, and full-stack development. CGPA: <strong>7.04</strong></p>
+                        <div class="timeline-tags">
+                            <span>Computer Applications</span><span>CGPA: 7.04</span>
+                        </div>
+                    </div>
+                </div>
+
+                 <div class="timeline-item reveal-up">
+                    <div class="timeline-marker">
+                        <div class="marker-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="marker-line"></div>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-type edu">Education</div>
+                        <h3 class="timeline-title">B.Sc. Computer Science</h3>
+                        <span class="timeline-org">Periyar Maniammai Institute of Science &amp; Technology</span>
+                        <span class="timeline-date">2021 – 2024</span>
+                        <p class="timeline-desc">Graduated with outstanding academic performance. CGPA: <strong>9.01</strong> — consistent excellence across all semesters.</p>
+                        <div class="timeline-tags">
+                            <span>Computer Science</span><span>CGPA: 9.01</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal-up">
+                    <div class="timeline-marker">
+                        <div class="marker-icon current-pulse"><i class="fas fa-code"></i></div>
+                        <div class="marker-line"></div>
+                    </div>
+                    <div class="timeline-card current-card">
+                        <div class="timeline-type current-badge"><span class="live-dot"></span> Current</div>
+                        <h3 class="timeline-title">Full Stack Developer Intern</h3>
+                        <span class="timeline-org">Scorpion Infotech Solutions</span>
+                        <span class="timeline-date">2025 – Present</span>
+                        <p class="timeline-desc">Developing scalable web applications using modern frameworks. Implementing responsive UI designs and RESTful APIs. Involved in a real-time project for <strong>KPR Engineering College, Coimbatore</strong> — building a comprehensive Hostel Management System for students, wardens, and administrators.</p>
+                        <div class="timeline-tags">
+                            <span>Python</span><span>Flask</span><span>MySQL</span><span>REST API</span><span>Full Stack</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal-up">
+                    <div class="timeline-marker">
+                        <div class="marker-icon"><i class="fas fa-briefcase"></i></div>
+                        <div class="marker-line"></div>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-type intern">Internship</div>
+                        <h3 class="timeline-title">Web Development Intern</h3>
+                        <span class="timeline-org">Octanet Services Pvt. Ltd.</span>
+                        <span class="timeline-date">Nov 2023 – Jan 2024</span>
+                        <p class="timeline-desc">Built production-ready web components using HTML, CSS, and JavaScript. Gained hands-on experience in frontend architecture and UI development workflows.</p>
+                        <div class="timeline-tags">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>UI</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item reveal-up">
+                    <div class="timeline-marker">
+                        <div class="marker-icon"><i class="fas fa-briefcase"></i></div>
+                        <div class="marker-line"></div>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-type intern">Internship</div>
+                        <h3 class="timeline-title">Web Development Intern</h3>
+                        <span class="timeline-org">Codebind Technologies</span>
+                        <span class="timeline-date">Jun 2023 – Jul 2023</span>
+                        <p class="timeline-desc">Designed interactive web pages and strengthened coding fundamentals. Learned practical development workflow and project structuring techniques.</p>
+                        <div class="timeline-tags">
+                            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Project Structure</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-num">04</span>
+                <h2 class="section-title">Featured Projects</h2>
+            </div>
+            <div class="projects-grid">
+
+                <div class="project-card featured reveal-up">
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-brain"></i></div>
+                        <span class="project-badge">PG Project</span>
+                    </div>
+                    <h3 class="project-title">ML-Based Diabetes Prediction System</h3>
+                    <p class="project-desc">
+                        Built an end-to-end machine learning pipeline to classify diabetic and non-diabetic patients using clinical parameters. Performed data preprocessing, model training and evaluation, and deployed a real-time prediction interface using Flask.
+                    </p>
+                    <div class="project-tech">
+                        <span>Python</span><span>Pandas</span><span>Scikit-learn</span><span>Flask</span><span>ML</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://github.com/paripoorana/diabetes-management-system" target="_blank" class="project-link">
+                            <i class="fab fa-github"></i> View on GitHub
+                        </a>
+                    </div>
+                </div>
+
+                <div class="project-card reveal-up">
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-leaf"></i></div>
+                        <span class="project-badge award">&#127942; Award-Winning</span>
+                    </div>
+                    <h3 class="project-title">IoT-Based Smart Agriculture System</h3>
+                    <p class="project-desc">
+                        Designed a real-time IoT system to detect harmful animals entering agricultural fields and alert farmers instantly. Integrated sensors with embedded logic and tested movement detection algorithms using Python.
+                    </p>
+                    <div class="project-tech">
+                        <span>IoT Sensors</span><span>Embedded C</span><span>Python</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://github.com/paripoorana/animal_monitoring_system" target="_blank" class="project-link">
+                            <i class="fab fa-github"></i> View on GitHub
+                        </a>
+                        <span class="project-note"><i class="fas fa-trophy"></i> Best Paper Award</span>
+                    </div>
+                </div>
+
+                <div class="project-card reveal-up">
+                    <div class="project-header">
+                        <div class="project-icon"><i class="fas fa-id-card"></i></div>
+                        <span class="project-badge">Role-Based System</span>
+                    </div>
+                    <h3 class="project-title">Digital Outpass Management System</h3>
+                    <p class="project-desc">
+                        Developed a role-based web application to manage student outpass requests within a college campus. Enables structured approval workflows involving students, tutors, wardens, watchmen, and parents with real-time status tracking.
+                    </p>
+                    <div class="project-tech">
+                        <span>Python</span><span>MySQL</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
+                    </div>
+                    <div class="project-footer">
+                        <a href="https://github.com/paripoorana" target="_blank" class="project-link">
+                            <i class="fab fa-github"></i> View on GitHub
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Paper Presentation -->
+            <div class="paper-card reveal-up">
+                <div class="paper-icon"><i class="fas fa-scroll"></i></div>
+                <div class="paper-content">
+                    <span class="paper-label">International Conference Publication</span>
+                    <h3 class="paper-title">"Integrating IoT-Based Animal Detection Systems for Smart Agriculture"</h3>
+                    <p class="paper-desc">Research paper presented at an International Conference on Smart Agriculture. Received the <strong>Best Paper Award</strong> for innovative application of IoT in precision farming.</p>
+                </div>
+                <div class="paper-award">
+                    <i class="fas fa-award"></i>
+                    <span>Best Paper</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements & Certifications -->
+    <section class="achievements" id="achievements">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-num">05</span>
+                <h2 class="section-title">Achievements &amp; Certifications</h2>
+            </div>
+            <div class="achievements-grid">
+
+                <div class="achievement-card reveal-up">
+                    <div class="ach-icon gold"><i class="fas fa-trophy"></i></div>
+                    <div class="ach-content">
+                        <h4>Best Paper Award</h4>
+                        <p>International Conference on Smart Agriculture — for IoT-based animal detection research</p>
+                    </div>
+                </div>
+
+                <div class="achievement-card reveal-up">
+                    <div class="ach-icon blue"><i class="fab fa-aws"></i></div>
+                    <div class="ach-content">
+                        <h4>AWS Cloud Practitioner (C004)</h4>
+                        <p>Completed via Cognizant tech4All — foundational cloud computing certification</p>
+                    </div>
+                </div>
+
+                <div class="achievement-card reveal-up">
+                    <div class="ach-icon green"><i class="fab fa-python"></i></div>
+                    <div class="ach-content">
+                        <h4>Python Programming — Parts 1 &amp; 2</h4>
+                        <p>Infosys Springboard — Programming Fundamentals using Python (Mar 2026)</p>
+                    </div>
+                </div>
+
+                <div class="achievement-card reveal-up">
+                    <div class="ach-icon purple"><i class="fas fa-language"></i></div>
+                    <div class="ach-content">
+                        <h4>Rashtrabhasha Visharad</h4>
+                        <p>Certified Hindi language proficiency — national-level language examination</p>
+                    </div>
+                </div>
+
+                <div class="achievement-card reveal-up">
+                    <div class="ach-icon gold"><i class="fas fa-medal"></i></div>
+                    <div class="ach-content">
+                        <h4>Gold — District Level Skating</h4>
+                        <p>District Level Skating Championship — Gold Medalist</p>
+                    </div>
+                </div>
+
+                <div class="achievement-card reveal-up">
+                    <div class="ach-icon silver"><i class="fas fa-medal"></i></div>
+                    <div class="ach-content">
+                        <h4>Bronze — State Level Skating</h4>
+                        <p>State Level Skating Championship — Bronze Medalist</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="contact-bg">
+            <div class="orb orb-c1"></div>
+            <div class="orb orb-c2"></div>
+        </div>
+        <div class="container">
+            <div class="section-header reveal-up">
+                <span class="section-num">06</span>
+                <h2 class="section-title light">Let's Connect</h2>
+            </div>
+            <div class="contact-layout">
+                <div class="contact-left reveal-left">
+                    <p class="contact-intro">
+                        I'm actively seeking for opportunities where I can contribute to meaningful projects and grow alongside a global team.
+                    </p>
+                    <p class="contact-intro">
+                        Whether you have an opportunity, a project, or just want to say hello - my inbox is always open.
+                    </p>
+                    <div class="contact-info-list">
+                        <div class="contact-info-item">
+                            <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="ci-text">
+                                <span class="ci-label">Email</span>
+                                <a href="mailto:paripooranagurunathan@gmail.com" class="ci-value email-address">paripooranagurunathan@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="ci-icon"><i class="fab fa-github"></i></div>
+                            <div class="ci-text">
+                                <span class="ci-label">GitHub</span>
+                                <a href="https://github.com/paripoorana" target="_blank" class="ci-value">github.com/paripoorana</a>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="ci-icon"><i class="fab fa-linkedin"></i></div>
+                            <div class="ci-text">
+                                <span class="ci-label">LinkedIn</span>
+                                <a href="https://www.linkedin.com/in/paripoorana-g-572932249" target="_blank" class="ci-value">paripoorana-g-572932249</a>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="ci-text">
+                                <span class="ci-label">Location</span>
+                                <span class="ci-value">India · Open for Opportunities</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-right reveal-right">
+                    <!--
+                        HOW TO ACTIVATE THIS FORM:
+                        1. Go to https://formspree.io → sign up FREE with your Gmail
+                        2. Click "New Form" → name it "Portfolio Contact"
+                        3. Copy the form endpoint (looks like: https://formspree.io/f/xyzabcde)
+                        4. Replace YOUR_FORM_ID below with your actual ID (just the last part e.g. xyzabcde)
+                        Done! Every message will arrive in your Gmail instantly.
+                    -->
+                    <form class="contact-form" id="contactForm" action="https://formspree.io/f/mreokllg" method="POST">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" placeholder="Who are you?" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="How can I reach you?" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="What's this about?" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell me more…" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                        <p class="form-note" id="formNote"></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <span class="footer-logo">PG<span class="logo-dot">.</span></span>
+                <p class="footer-copy">&#169; <span id="current-year"></span> Paripoorana G. Crafted with passion &amp; precision.</p>
+                <div class="footer-social">
+                    <a href="https://github.com/paripoorana" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/paripoorana-g-572932249" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="mailto:paripooranagurunathan@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
